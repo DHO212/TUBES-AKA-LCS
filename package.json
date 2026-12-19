@@ -4,7 +4,9 @@
   "type": "module",
   "scripts": {
     "dev": "npm --prefix frontend run dev",
+    "sync:data": "node scripts/sync-static-data.mjs",
     "build": "npm --prefix frontend run build",
+    "build:pages": "node scripts/sync-static-data.mjs && npm --prefix frontend run build",
     "start": "node backend/server.mjs"
   }
 }
