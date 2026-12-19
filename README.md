@@ -144,3 +144,6 @@ atas. Adapter C++ juga dapat dikompilasi manual:
 ```bash
 g++ -std=c++11 -O2 -Wall -Wextra backend/src/circles_api.cpp src/lcs.cpp -o backend/bin/circles_api
 ```
+Author:
+Mario Satya Febrian
+Opra Ridho Illahi
