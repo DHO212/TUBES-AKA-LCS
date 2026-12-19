@@ -9,6 +9,11 @@ memuat urutan waktu; ID circle diurutkan menaik dan dibuat unik, sehingga LCS
 pada representasi ini setara dengan jumlah circle yang sama. Hasil bukan
 deteksi bot atau ukuran perilaku temporal.
 
+## Kelompok 3
+# Anggota :
+- Mario Satya Febrian - 103012500100
+- Opra Ridho Illahi - 103012500100
+
 ## Struktur proyek
 
 ```text
