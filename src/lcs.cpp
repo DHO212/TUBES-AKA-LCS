@@ -265,8 +265,7 @@ HasilLCS ujiLCS(const Akun &A, const Akun &B, int metode, double threshold) {
     }
 
     clock_t selesai = clock();
-    clock_t durasi = selesai - mulai;
-    hasil.waktuMs = durasi.count();
+    hasil.waktuMs = (double)(selesai - mulai) / CLOCKS_PER_SEC * 1000.0;
 
     if (!hasil.dilewati && !hasil.gagal) {
         int totalPanjang = A.panjang + B.panjang;
